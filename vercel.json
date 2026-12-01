@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/research/agu-abstracts(.*)",
+      "destination": "https://agu-abstracts.carbonplan.org/research/agu-abstracts$1"
+    },
+    {
       "source": "/research/oae-efficiency-explainer",
       "destination": "https://research.carbonplan.org/research/oae-efficiency-explainer"
     },
