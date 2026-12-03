@@ -30,6 +30,15 @@ const highlights = [
 
 const press = [
   {
+    source: ['REDD-Monitor'],
+    href: 'https://reddmonitor.substack.com/p/the-rimba-raya-redd-project-has-been',
+    title:
+      'The Rimba Raya REDD project has been severely burned in Indonesia’s wildfire catastrophe',
+    authors: ['Chris Lang'],
+    date: '12-02-26',
+    format: 'print',
+  },
+  {
     source: ['MIT Technology Review'],
     href: 'https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/',
     title:
