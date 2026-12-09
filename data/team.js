@@ -68,7 +68,7 @@ const team = [
 
 const board = [
   ['Jeremy Freeman', 'CarbonPlan Co-founder'],
-  ['Kelly Gannon', 'National Domestic Workers Alliance'],
+  ['Kelly Gannon', 'Independent researcher and advisor'],
   ['Gernot Wagner', 'Columbia Business School'],
   ['Arjuna Dibley', 'University of Singapore'],
   ['Tracy Teal', 'openRxiv'],
