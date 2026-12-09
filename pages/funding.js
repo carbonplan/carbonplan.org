@@ -38,8 +38,9 @@ const Funding = () => {
             either category (for individual donors an asterisk indicates that we
             received a matching donation from their company). We have also
             benefited from sponsored compute credits from Amazon Web Services
-            and Microsoft Azure. Funding for additional, ongoing projects will
-            be listed in the future. Read more in our Annual Reports (
+            and Microsoft Azure, and from free data hosting on Source
+            Cooperative. Funding for additional, ongoing projects will be listed
+            in the future. Read more in our Annual Reports (
             <Link href='https://files.carbonplan.org/CarbonPlan-Annual-Report-2020.pdf'>
               2020
             </Link>
