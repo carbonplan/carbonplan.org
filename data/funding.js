@@ -98,7 +98,7 @@ const unrestricted = [
     <span>
       Elizabeth + James
       <br />
-      Batson Fund
+      Batson Fund*
     </span>,
     'Individual',
   ],
